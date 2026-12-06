@@ -1,0 +1,20 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "IoT Sensor Schema V1",
+    "type": "object",
+    "required": [
+        "schema_version",
+        "device_id",
+        "temperature",
+        "humidity",
+        "timestamp"
+    ],
+    "properties": {
+        "schema_version": {"type": "integer", "const": 1},
+        "device_id": {"type": "string"},
+        "temperature": {"type": "number"},
+        "humidity": {"type": "number"},
+        "timestamp": {"type": "string"}
+    },
+    "additionalProperties": false
+}

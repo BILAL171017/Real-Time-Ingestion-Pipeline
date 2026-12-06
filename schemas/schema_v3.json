@@ -1,0 +1,26 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "IoT Sensor Schema V3",
+    "type": "object",
+    "required": [
+        "schema_version",
+        "device_id",
+        "temperature",
+        "humidity",
+        "timestamp",
+        "pressure",
+        "location",
+        "battery_level"
+    ],
+    "properties": {
+        "schema_version": {"type": "integer", "const": 3},
+        "device_id": {"type": "string"},
+        "temperature": {"type": "number"},
+        "humidity": {"type": "number"},
+        "timestamp": {"type": "string"},
+        "pressure": {"type": "number"},
+        "location": {"type": "string"},
+        "battery_level": {"type": "integer"}
+    },
+    "additionalProperties": false
+}
